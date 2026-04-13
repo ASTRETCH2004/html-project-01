@@ -1,0 +1,46 @@
+.navi {
+    list-style-type: none; /* 去圓點 */
+    padding: 0;
+    margin: 0;
+    background-color: #184a70; /* 背景 */
+    font-size: 0;        
+}
+
+.navi li {
+    display: inline-block;  /* 橫著排 */
+    font-size: 24px;     
+}
+
+.navi li a, .navi li span {
+    display: block;
+    padding: 10px 20px;
+    color: rgb(231, 231, 231);
+    text-decoration: none;
+}
+
+.navi li:hover {
+    background-color: #007bff;
+    cursor: pointer;
+}
+
+.navi li.nav-title{
+    font-family: "LXGW WenKai Mono TC", monospace;
+    font-style: normal;
+    color: rgb(241, 238, 223);
+    margin: 0;
+    margin-right: 30px; /* 標題選單之距 */
+    font-size: 30px;
+}
+.tito{
+    font-family: "LXGW WenKai Mono TC", monospace;
+    font-size: 48px;
+    color: darkblue;
+}
+.tito2{
+    font-family: "LXGW WenKai Mono TC", monospace;
+    font-size: 32px;
+}
+table, th, td {
+    border: 1px solid black;
+    font-size: 30px;
+}
